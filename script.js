@@ -42,7 +42,7 @@ PARATANDA
 </div>
 
 
-<button class="detalle">
+<button class="detalle" onclick="verModelo('${n}')">
 
 VER MODELO
 
@@ -76,7 +76,6 @@ let v = document
 .toLowerCase();
 
 
-
 document
 .querySelectorAll('.card')
 .forEach((c)=>{
@@ -85,14 +84,11 @@ document
 let texto = c.innerText.toLowerCase();
 
 
-
 if(texto.includes(v) || v===""){
 
 c.style.display="block";
 
-}
-
-else{
+}else{
 
 c.style.display="none";
 
@@ -100,6 +96,56 @@ c.style.display="none";
 
 
 });
+
+
+}
+
+
+
+
+function verModelo(numero){
+
+
+let ventana = document.createElement("div");
+
+
+ventana.className="modal";
+
+
+ventana.innerHTML = `
+
+<div class="modal-contenido">
+
+
+<span onclick="this.parentElement.parentElement.remove()">
+
+✕
+
+</span>
+
+
+<img src="catalogo/modelo_${numero}.jpeg">
+
+
+<h2>MODELO #${numero}</h2>
+
+
+<p>PARATANDA</p>
+
+
+<button onclick="this.parentElement.parentElement.remove()">
+
+CERRAR
+
+</button>
+
+
+</div>
+
+`;
+
+
+document.body.appendChild(ventana);
 
 
 }
