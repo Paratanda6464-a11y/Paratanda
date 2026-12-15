@@ -1,189 +1,281 @@
 *{
-    box-sizing:border-box;
+box-sizing:border-box;
 }
 
 body{
-    margin:0;
-    font-family:Arial, Helvetica, sans-serif;
-    background:#080808;
-    color:white;
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#080808;
+color:white;
 }
 
 
-/* PORTADA */
+/* PORTADA COMPLETA */
 
 .hero{
-    min-height:100vh;
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-    align-items:center;
-    text-align:center;
-    padding:30px;
-    position:relative;
-    overflow:hidden;
-    background:
-    radial-gradient(circle at top,#222,#000 70%);
+
+height:100vh;
+width:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+position:relative;
+overflow:hidden;
+
+background:#000;
+
 }
 
 
-.hero-overlay{
-    position:absolute;
-    inset:0;
-    background:linear-gradient(
-        135deg,
-        rgba(245,130,32,.15),
-        transparent
-    );
-}
-
+/* IMAGEN GRANDE */
 
 .logo-portada{
-    width:320px;
-    max-width:85%;
-    border-radius:20px;
-    position:relative;
-    z-index:2;
-    box-shadow:0 0 40px rgba(245,130,32,.35);
+
+position:absolute;
+width:100%;
+height:100%;
+object-fit:cover;
+
+filter:
+brightness(.55)
+contrast(1.1);
+
+}
+
+
+/* CAPA OSCURA */
+
+.hero-overlay{
+
+position:absolute;
+inset:0;
+
+background:
+linear-gradient(
+to bottom,
+rgba(0,0,0,.15),
+rgba(0,0,0,.75)
+);
+
+}
+
+
+/* TEXTO */
+
+.hero-text{
+
+position:relative;
+z-index:2;
+
+margin-top:350px;
+
 }
 
 
 .hero h1{
-    position:relative;
-    z-index:2;
-    color:#f58220;
-    font-size:60px;
-    margin:20px 0 5px;
-    letter-spacing:3px;
+
+font-size:70px;
+letter-spacing:5px;
+
+color:#f58220;
+
+text-shadow:
+0 0 20px #000;
+
+margin:10px;
+
 }
 
 
 .hero h2{
-    position:relative;
-    z-index:2;
-    font-size:28px;
-    margin:5px;
+
+font-size:30px;
+
+margin:10px;
+
 }
 
 
 .hero p{
-    position:relative;
-    z-index:2;
-    font-size:20px;
-    color:#ddd;
+
+font-size:20px;
+
 }
 
 
+/* BOTON PREMIUM */
+
 .boton{
-    position:relative;
-    z-index:2;
-    margin-top:30px;
-    padding:16px 45px;
-    background:#f58220;
-    color:white;
-    text-decoration:none;
-    border-radius:40px;
-    font-weight:bold;
-    font-size:18px;
-    transition:.3s;
+
+display:inline-flex;
+
+align-items:center;
+justify-content:center;
+
+width:220px;
+height:85px;
+
+background:#f58220;
+
+color:white;
+
+font-size:20px;
+font-weight:bold;
+
+text-decoration:none;
+
+border-radius:50%;
+
+transform:scaleX(1.35);
+
+box-shadow:
+
+0 10px 30px rgba(245,130,32,.5);
+
+
+transition:.3s;
+
 }
 
 
 .boton:hover{
-    transform:scale(1.05);
-    background:white;
-    color:#000;
+
+transform:scaleX(1.45) scale(1.05);
+
+background:white;
+
+color:#000;
+
 }
 
 
 /* BUSCADOR */
 
 .busqueda{
-    padding:30px;
-    text-align:center;
+
+padding:30px;
+text-align:center;
+
 }
 
 
 input{
-    width:85%;
-    max-width:550px;
-    padding:16px;
-    border-radius:30px;
-    border:2px solid #f58220;
-    background:#111;
-    color:white;
-    font-size:18px;
+
+width:85%;
+max-width:550px;
+
+padding:16px;
+
+border-radius:30px;
+
+border:2px solid #f58220;
+
+background:#111;
+
+color:white;
+
+font-size:18px;
+
 }
 
 
-/* TITULO CATALOGO */
+
+/* CATALOGO */
 
 .catalogo-titulo{
-    text-align:center;
+
+text-align:center;
+
 }
 
 
 .catalogo-titulo h2{
-    color:#f58220;
-    font-size:32px;
+
+color:#f58220;
+
+font-size:35px;
+
 }
 
 
-/* PRODUCTOS */
-
 .grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
-    gap:25px;
-    padding:30px;
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(230px,1fr));
+
+gap:25px;
+
+padding:30px;
+
 }
 
 
 .card{
-    background:#111;
-    border:1px solid #333;
-    border-radius:20px;
-    padding:18px;
-    text-align:center;
-    transition:.3s;
+
+background:#111;
+
+border:1px solid #333;
+
+border-radius:20px;
+
+padding:18px;
+
+text-align:center;
+
 }
 
-
-.card:hover{
-    transform:translateY(-8px);
-    border-color:#f58220;
-}
 
 
 .card img{
-    width:100%;
-    height:230px;
-    object-fit:contain;
+
+width:100%;
+
+height:230px;
+
+object-fit:contain;
+
 }
 
 
 .modelo{
-    font-weight:bold;
-    color:#f58220;
-    font-size:24px;
+
+color:#f58220;
+
+font-size:24px;
+
+font-weight:bold;
+
 }
 
 
-
-/* CELULAR */
 
 @media(max-width:600px){
 
 .hero h1{
-    font-size:42px;
+
+font-size:45px;
+
 }
 
-.hero h2{
-    font-size:22px;
+
+.hero-text{
+
+margin-top:250px;
+
 }
 
-.logo-portada{
-    width:260px;
+
+.boton{
+
+width:180px;
+
+height:70px;
+
+font-size:16px;
+
 }
 
 }
