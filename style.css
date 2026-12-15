@@ -2,6 +2,7 @@
 box-sizing:border-box;
 }
 
+
 body{
 margin:0;
 font-family:Arial, Helvetica, sans-serif;
@@ -10,7 +11,7 @@ color:white;
 }
 
 
-/* PORTADA PREMIUM */
+/* PORTADA */
 
 .hero{
 
@@ -20,8 +21,6 @@ width:100%;
 display:flex;
 justify-content:center;
 align-items:flex-end;
-
-text-align:center;
 
 position:relative;
 overflow:hidden;
@@ -49,12 +48,11 @@ contrast(1.1);
 }
 
 
-/* CAPA OSCURA */
+/* OSCURECER IMAGEN */
 
 .hero-overlay{
 
 position:absolute;
-
 inset:0;
 
 background:
@@ -67,7 +65,8 @@ rgba(0,0,0,.85)
 }
 
 
-/* TEXTO PORTADA */
+
+/* FRASE Y BOTON */
 
 .hero-text{
 
@@ -77,53 +76,32 @@ z-index:2;
 
 width:100%;
 
-padding:40px 20px 50px;
+text-align:center;
 
-background:
-linear-gradient(
-transparent,
-rgba(0,0,0,.85)
-);
+padding:40px 20px 60px;
 
 }
 
 
-.hero h1{
 
-font-size:70px;
+.frase{
 
-letter-spacing:5px;
+font-size:38px;
 
-color:#f58220;
+font-weight:bold;
+
+max-width:700px;
+
+margin:0 auto 35px;
 
 text-shadow:
-0 0 25px #000;
-
-margin:10px;
-
-}
-
-
-.hero h2{
-
-font-size:30px;
-
-margin:10px;
-
-}
-
-
-.hero p{
-
-font-size:20px;
-
-color:#ddd;
+0 5px 20px #000;
 
 }
 
 
 
-/* BOTON PREMIUM */
+/* BOTON */
 
 .boton{
 
@@ -132,7 +110,6 @@ display:inline-flex;
 align-items:center;
 
 justify-content:center;
-
 
 width:230px;
 
@@ -143,11 +120,9 @@ background:#f58220;
 
 color:white;
 
-
 font-size:20px;
 
 font-weight:bold;
-
 
 text-decoration:none;
 
@@ -170,11 +145,11 @@ transition:.3s;
 
 .boton:hover{
 
-transform:scaleX(1.45) scale(1.05);
-
 background:white;
 
 color:#000;
+
+transform:scaleX(1.45) scale(1.05);
 
 }
 
@@ -188,9 +163,8 @@ padding:30px;
 
 text-align:center;
 
-background:#080808;
-
 }
+
 
 
 input{
@@ -199,21 +173,15 @@ width:85%;
 
 max-width:550px;
 
-
 padding:16px;
-
 
 border-radius:30px;
 
-
 border:2px solid #f58220;
-
 
 background:#111;
 
-
 color:white;
-
 
 font-size:18px;
 
@@ -227,14 +195,38 @@ font-size:18px;
 
 text-align:center;
 
+padding:20px;
+
 }
+
+
+.catalogo-titulo h1{
+
+font-size:55px;
+
+letter-spacing:5px;
+
+color:#f58220;
+
+margin:10px;
+
+}
+
 
 
 .catalogo-titulo h2{
 
-color:#f58220;
+font-size:30px;
 
-font-size:35px;
+margin:5px;
+
+}
+
+
+
+.catalogo-titulo p{
+
+color:#ccc;
 
 }
 
@@ -249,9 +241,7 @@ display:grid;
 grid-template-columns:
 repeat(auto-fit,minmax(230px,1fr));
 
-
 gap:25px;
-
 
 padding:30px;
 
@@ -308,9 +298,8 @@ font-weight:bold;
 
 height:100vh;
 
-align-items:flex-end;
-
 }
+
 
 
 .logo-portada{
@@ -322,34 +311,23 @@ background:#000;
 }
 
 
+
 .hero-text{
 
-padding:20px 15px 35px;
+padding-bottom:35px;
 
 }
 
 
-.hero h1{
 
-font-size:38px;
+.frase{
 
-letter-spacing:3px;
+font-size:24px;
 
-}
-
-
-.hero h2{
-
-font-size:20px;
+padding:0 15px;
 
 }
 
-
-.hero p{
-
-font-size:16px;
-
-}
 
 
 .boton{
@@ -361,5 +339,21 @@ height:70px;
 font-size:16px;
 
 }
+
+
+
+.catalogo-titulo h1{
+
+font-size:40px;
+
+}
+
+
+.catalogo-titulo h2{
+
+font-size:22px;
+
+}
+
 
 }
