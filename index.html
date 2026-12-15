@@ -4,7 +4,7 @@
 <head>
 
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>PARATANDA | Catálogo Premium de Tenis</title>
 
@@ -12,74 +12,58 @@
 
 </head>
 
-
 <body>
-
 
 <header class="hero">
 
+    <div class="hero-overlay"></div>
 
-<div class="hero-overlay"></div>
+    <img src="portada.webp" class="logo-portada">
 
+    <div class="hero-text">
 
-<img src="portada.webp" class="logo-portada">
+        <p class="frase">
+            Encuentra el par que define tu estilo
+        </p>
 
+        <a href="#catalogo" class="boton">
+            EXPLORAR CATÁLOGO
+        </a>
 
-<div class="hero-text">
-
-
-<p class="frase">
-Encuentra el par que define tu estilo
-</p>
-
-
-<a href="#catalogo" class="boton">
-EXPLORAR CATÁLOGO
-</a>
-
-
-</div>
-
+    </div>
 
 </header>
 
 
+<section class="catalogo">
 
-<section class="catalogo" id="catalogo">
+    <section class="busqueda">
 
+        <input
+            id="buscador"
+            placeholder="🔍 Buscar modelo..."
+            onkeyup="buscar()">
 
-<section class="busqueda">
-
-<input 
-id="buscador" 
-placeholder="🔍 Buscar modelo..."
-onkeyup="buscar()">
-
-</section>
+    </section>
 
 
+    <section class="catalogo-titulo">
 
-<section class="catalogo-titulo">
+        <h1>PARATANDA</h1>
 
-<h1>PARATANDA</h1>
+        <h2>Catálogo Premium de Tenis</h2>
 
-<h2>Catálogo Premium de Tenis</h2>
+        <p>Selecciona tu próximo par</p>
 
-<p>Selecciona tu próximo par</p>
-
-</section>
-
+    </section>
 
 
-<main id="catalogo"></main>
-
+    <main id="catalogo"></main>
 
 </section>
-
 
 
 <script src="script.js"></script>
-
 
 </body>
 
