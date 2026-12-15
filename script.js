@@ -17,7 +17,6 @@ h += `
 
 <div class="card">
 
-
 <div class="imagen-producto">
 
 <img src="catalogo/modelo_${n}.jpeg">
@@ -51,7 +50,6 @@ VER MODELO
 
 </div>
 
-
 </div>
 
 `;
@@ -60,7 +58,6 @@ VER MODELO
 
 
 h += '</div>';
-
 
 cont.innerHTML = h;
 
@@ -71,17 +68,19 @@ cont.innerHTML = h;
 function buscar(){
 
 let v = document
-.getElementById('buscador')
+.getElementById("buscador")
 .value
 .toLowerCase();
 
 
+
 document
-.querySelectorAll('.card')
+.querySelectorAll(".card")
 .forEach((c)=>{
 
 
 let texto = c.innerText.toLowerCase();
+
 
 
 if(texto.includes(v) || v===""){
@@ -96,7 +95,6 @@ c.style.display="none";
 
 
 });
-
 
 }
 
@@ -114,26 +112,39 @@ ventana.className="modal";
 
 ventana.innerHTML = `
 
+
 <div class="modal-contenido">
 
 
-<span onclick="this.parentElement.parentElement.remove()">
+<button class="cerrar" onclick="cerrarModelo()">
 
 ✕
 
-</span>
+</button>
+
 
 
 <img src="catalogo/modelo_${numero}.jpeg">
 
 
-<h2>MODELO #${numero}</h2>
+
+<h2>
+
+MODELO #${numero}
+
+</h2>
 
 
-<p>PARATANDA</p>
+
+<p>
+
+PARATANDA
+
+</p>
 
 
-<button onclick="this.parentElement.parentElement.remove()">
+
+<button class="cerrar-modelo" onclick="cerrarModelo()">
 
 CERRAR
 
@@ -142,11 +153,26 @@ CERRAR
 
 </div>
 
+
 `;
 
 
 document.body.appendChild(ventana);
 
+
+}
+
+
+
+function cerrarModelo(){
+
+let modal=document.querySelector(".modal");
+
+if(modal){
+
+modal.remove();
+
+}
 
 }
 
